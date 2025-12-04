@@ -1,0 +1,87 @@
+.my-loans {
+  max-width: 1200px;
+}
+
+.loans-table {
+  background: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.loans-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.loans-table th,
+.loans-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.loans-table th {
+  background: #f9fafb;
+  font-weight: 600;
+  color: #333;
+}
+
+.book-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-info strong {
+  margin-bottom: 0.25rem;
+}
+
+.book-info span {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.status.issued {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status.overdue {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status.returned {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.btn-renew {
+  padding: 0.5rem 1rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-renew:hover {
+  background: #1d4ed8;
+}
+
+.no-loans {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  background: white;
+  border-radius: 0.5rem;
+}
+
