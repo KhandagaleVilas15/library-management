@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: libraryapp-frontend
+  namespace: libraryapp
+  labels:
+    app: libraryapp-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: libraryapp-frontend
+  template:
+    metadata:
+      labels:
+        app: libraryapp-frontend
+    spec:
+      containers: 
+        - name: libraryapp-frontend
+          image: libraryapp-frontend:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
+              name: http
+              protocol: TCP
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "256Mi"
+              cpu: "500m"
+          env:
+          - name: REACT_APP_API_URL
+            valueFrom:
+              configMapKeyRef:
+                name: libraryapp-config
+                key: REACT_APP_API_URL
+          
